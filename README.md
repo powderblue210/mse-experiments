@@ -36,3 +36,5 @@
 9주차 Airjet Heat Transfer (에어제트 온도 및 속도 측정) `Updated 2026.11.24`
 
 10주차 Heat Pump (증기압축 사이클의 성능) `Updated 2026.12.02`
+
+11주차 Friction Coefficient (관내유동 마찰계수 측정) `Updated 2026.12.08`
